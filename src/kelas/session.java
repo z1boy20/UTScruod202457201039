@@ -4,10 +4,6 @@
  */
 package kelas;
 
-/**
- *
- * @author ASUS
- */
 public class session {
      private static String userName, nama, email, status;
 

@@ -141,11 +141,12 @@ public class user extends koneksi {
 
             try {
 
-                query = "UPDATE user SET userEmail = ?, userPassword = MD5(?), userFullName = ?, userStatus = ? WHERE userName = ?";
+                query = "UPDATE user SET userEmail = ?, userPassword = MD5(?), userFullName = ?, userStatus = ?"
+                        + " WHERE userName = ?";
 
                 psVar = cnVar.prepareStatement(query);
                 psVar.setString(1, this.userEmail);
-                psVar.setString(2, this.userPassword);
+                psVar.setString(2, this.userPassword); 
                 psVar.setString(3, this.userFullName);
                 psVar.setInt(4, this.userStatus);
                 psVar.setString(5, this.userName);

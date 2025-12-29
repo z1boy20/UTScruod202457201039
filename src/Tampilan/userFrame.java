@@ -15,7 +15,7 @@ import kelas.user;
  *
  * @author ASUS
  */
-public class userFrame extends javax.swing.JFrame {
+public final class userFrame extends javax.swing.JFrame {
 
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(userFrame.class.getName());
 
@@ -101,6 +101,7 @@ public class userFrame extends javax.swing.JFrame {
         jLabel1.setText("User");
 
         jPanel1.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+        jPanel1.setForeground(new java.awt.Color(51, 51, 255));
 
         jUsername.setText("Username");
 
